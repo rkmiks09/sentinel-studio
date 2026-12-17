@@ -1,0 +1,31 @@
+{
+  "format": "sentinel-inventory-1",
+  "region": "ap-south-1",
+  "collected_at": "2026-12-17T00:00:00Z",
+  "identity_namespace": "11111111111111111111111111111111",
+  "mode": "synthetic-test-no-aws-calls",
+  "audit": [
+    {
+      "operation": "describe_instances",
+      "attempted_calls": 0,
+      "status": "complete",
+      "count": 2
+    }
+  ],
+  "inventory": {
+    "describe_instances": [
+      {
+        "id": "ref-aaaaaaaaaaaaaaaa",
+        "state": "stopped",
+        "security_groups": [
+          "ref-cccccccccccccccc",
+          "ref-bbbbbbbbbbbbbbbb"
+        ]
+      },
+      {
+        "id": "ref-cccccccccccccccc",
+        "state": "running"
+      }
+    ]
+  }
+}
