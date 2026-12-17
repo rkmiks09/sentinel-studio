@@ -1,0 +1,6 @@
+# Current project release: v0.9.0
+Read docs/V09-RELEASE.md before changes. Do not label this preview v1.0. Complete Windows acceptance and real synthetic-data evaluation before expanding. Preserve previous versions and database compatibility. No live AWS calls or paid AI requests without operator authorization; never expose real client data. Current suite: 50 passing tests in build environment. Browser E2E blocked. Voice model not exercised live.
+
+# Sentinel Studio v0.6 development instructions
+
+Read README.md, docs/PROJECT-STATUS.md and docs/TEST-RESULTS.md first. Preserve existing workspace isolation and encrypted case storage. Never touch other repositories, real client data or credentials. No AWS calls or paid API calls without explicit operator approval. Strict collector plan defaults to blocked until exact pricing verified; reviewed mode is not a zero-charge guarantee. Keep local budget estimate separate from provider invoices. Never fabricate tests or model results. Run `python -m pytest -q` and JS syntax checks after changes. Preserve v0.2 database compatibility and require backup before upgrading. Keep current lightweight Windows deployment, retain the five command views, separate synthetic and AI timelines, and structured offline plans; add optional local LLM and richer retrieval only after profiling. No enterprise deployment now.

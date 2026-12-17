@@ -1,0 +1,9 @@
+{
+  "region": "ap-south-1",
+  "authorized": false,
+  "execution_environment_reviewed": false,
+  "review_date": "2026-12-17",
+  "operations": {
+    "describe_instances": {"no_additional_charge_confirmed": false, "pricing_evidence": ""}
+  }
+}
